@@ -1,0 +1,67 @@
+.skeleton {
+  border-radius: var(--radius-sm);
+  background: linear-gradient(
+    90deg,
+    var(--color-surface-alt) 25%,
+    var(--color-border) 50%,
+    var(--color-surface-alt) 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.2s ease-in-out infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+.skeleton--lg {
+  height: 1.25rem;
+  width: 40%;
+}
+
+.skeleton--md {
+  height: 1rem;
+  width: 85%;
+}
+
+.skeleton--sm {
+  height: 1rem;
+  width: 70%;
+}
+
+.emptyState {
+  text-align: center;
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+  padding: 2rem 1rem;
+}
+
+.invoices {
+  list-style: none;
+}
+
+.invoices__row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  border-bottom: 1px solid var(--color-border);
+  padding-bottom: 0.5rem;
+}
+
+.invoices__amount {
+  text-align: right;
+}
+
+.invoices__subscription {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  cursor: pointer;
+}

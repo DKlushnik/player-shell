@@ -1,0 +1,21 @@
+.card {
+  background: var(--color-surface, #ffffff);
+  color: var(--color-text, #111827);
+  border: 1px solid var(--color-border, #e5e7eb);
+  border-radius: var(--radius-lg, 12px);
+  padding: 1.25rem;
+  box-shadow: var(--shadow-brand, 0 1px 3px rgba(0, 0, 0, 0.08));
+}
+
+.card__title {
+  margin: 0 0 0.5rem;
+  font-family: var(--font-family, inherit);
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+.card__body {
+  color: var(--color-text-muted, #6b7280);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}

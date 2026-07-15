@@ -1,0 +1,45 @@
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 1.5rem;
+  border-bottom: 1px solid var(--color-border);
+  background: var(--color-surface);
+}
+
+.nav__brand {
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: var(--color-primary);
+}
+
+.nav__links {
+  display: flex;
+  gap: 1.25rem;
+  align-items: center;
+}
+
+.nav__link {
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.nav__link--active {
+  color: var(--color-text);
+}
+
+.nav__link:hover {
+  color: var(--color-text);
+}
+
+.nav__session {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.nav__theme {
+  cursor: pointer;
+}

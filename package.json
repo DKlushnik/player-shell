@@ -1,0 +1,14 @@
+{
+  "name": "player-shell-monorepo",
+  "private": true,
+  "packageManager": "pnpm@10.13.1",
+  "scripts": {
+    "dev": "pnpm --filter player-shell dev",
+    "build": "pnpm --filter player-shell build",
+    "start": "pnpm --filter player-shell start",
+    "lint": "pnpm --filter player-shell lint",
+    "test": "pnpm --filter player-shell test",
+    "story": "pnpm --filter theme-tenant-alpha story",
+    "story:build": "pnpm --filter theme-tenant-alpha story:build"
+  }
+}

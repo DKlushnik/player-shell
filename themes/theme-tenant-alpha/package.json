@@ -1,0 +1,26 @@
+{
+  "name": "theme-tenant-alpha",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Brand theme package for tenant 'alpha'. Design tokens + presentational components only, no business logic.",
+  "scripts": {
+    "story": "ladle serve",
+    "story:build": "ladle build"
+  },
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./tokens.css": "./tokens.css",
+    "./theme.config": "./theme.config.ts"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "devDependencies": {
+    "@ladle/react": "^5.1.1",
+    "@types/react": "^19",
+    "react": "19.2.4",
+    "typescript": "^5"
+  }
+}

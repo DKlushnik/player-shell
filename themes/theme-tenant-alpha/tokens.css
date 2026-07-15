@@ -1,0 +1,17 @@
+[data-brand="tenant-alpha"] {
+  --color-primary: #7c3aed;
+  --color-primary-hover: #6d28d9;
+  --color-primary-contrast: #ffffff;
+  --color-secondary: #f59e0b;
+
+  --color-background: #120c24;
+  --color-surface: #1c1533;
+  --color-surface-alt: #241a3f;
+
+  --color-text: #f5f3ff;
+  --color-text-muted: #b8adda;
+  --color-border: #3a2e5c;
+
+  --color-danger: #f87171;
+  --color-success: #4ade80;
+}
